@@ -1,0 +1,17 @@
+{
+    "updated_at": 1761737641000,
+    "data": {
+        "items": [
+            {
+                "url": "https://images.pexels.com/photos/1552106/pexels-photo-1552106.jpeg",
+                "caption": "Тренування в SportZone — сила, ритм, енергія",
+                "duration": 3000
+            },
+            {
+                "url": "https://images.pexels.com/photos/414029/pexels-photo-414029.jpeg",
+                "caption": "Кардіо для витривалості щодня",
+                "duration": 3000
+            }
+        ]
+    }
+}
