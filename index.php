@@ -9,12 +9,7 @@ $pages = [
   "nutrition" => ["title" => "Харчування"],
   "tips"      => ["title" => "Поради"],
   "contacts"  => ["title" => "Контакти"],
-  
-];
-
-$pages += [
-  "builder" => ["title" => "Медіа-центр — Редактор"],
-  "player"  => ["title" => "Медіа-центр — Перегляд"],
+  "anim"      => ["title" => "Анімація"],
 ];
 
 /*активна сторінка з URL*/
@@ -25,19 +20,12 @@ if (!array_key_exists($page, $pages)) { $page = "home"; }
 $menuBlock = 2;
 $menu = [];
 foreach ($pages as $slug => $meta) {
-  // спеціальні посилання для Carousel
-  if ($slug === 'builder') {
-    $href = 'carousel/editor.php';
-  } elseif ($slug === 'player') {
-    $href = 'carousel/viewer.php';
-  } else {
-    $href = "?page=".$slug;
-  }
-
+  
+  $href = ($slug === 'anim') ? '/Sport_zone/anim/play.php' : ('?page=' . $slug);
   $menu[] = [
     "title"  => $meta["title"],
     "href"   => $href,
-    "active" => ($slug === $page)
+    "active" => ($slug === $page)  
   ];
 }
 

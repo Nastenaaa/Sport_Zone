@@ -1,0 +1,198 @@
+[
+    {
+        "id": 1,
+        "type": "play",
+        "text": "натиснули Play — з’явився work",
+        "t_local": 1762786642155,
+        "t_server": 1762786642198
+    },
+    {
+        "id": 2,
+        "type": "start",
+        "text": "натиснули Start",
+        "t_local": 1762786646494,
+        "t_server": 1762786646497
+    },
+    {
+        "id": 3,
+        "type": "step",
+        "text": "крок dir=0 step=2",
+        "t_local": 1762786646496,
+        "t_server": 1762786646500
+    },
+    {
+        "id": 4,
+        "type": "step",
+        "text": "крок dir=0 step=3",
+        "t_local": 1762786646516,
+        "t_server": 1762786646520
+    },
+    {
+        "id": 5,
+        "type": "step",
+        "text": "крок dir=0 step=4",
+        "t_local": 1762786646536,
+        "t_server": 1762786646538
+    },
+    {
+        "id": 6,
+        "type": "step",
+        "text": "крок dir=0 step=5",
+        "t_local": 1762786646556,
+        "t_server": 1762786646559
+    },
+    {
+        "id": 7,
+        "type": "step",
+        "text": "крок dir=0 step=6",
+        "t_local": 1762786646576,
+        "t_server": 1762786646579
+    },
+    {
+        "id": 8,
+        "type": "step",
+        "text": "крок dir=0 step=7",
+        "t_local": 1762786646596,
+        "t_server": 1762786646599
+    },
+    {
+        "id": 9,
+        "type": "step",
+        "text": "крок dir=0 step=8",
+        "t_local": 1762786646616,
+        "t_server": 1762786646619
+    },
+    {
+        "id": 10,
+        "type": "step",
+        "text": "крок dir=0 step=9",
+        "t_local": 1762786646637,
+        "t_server": 1762786646641
+    },
+    {
+        "id": 11,
+        "type": "step",
+        "text": "крок dir=0 step=10",
+        "t_local": 1762786646657,
+        "t_server": 1762786646659
+    },
+    {
+        "id": 12,
+        "type": "step",
+        "text": "крок dir=0 step=11",
+        "t_local": 1762786646677,
+        "t_server": 1762786646679
+    },
+    {
+        "id": 13,
+        "type": "step",
+        "text": "крок dir=0 step=12",
+        "t_local": 1762786646697,
+        "t_server": 1762786646700
+    },
+    {
+        "id": 14,
+        "type": "step",
+        "text": "крок dir=0 step=13",
+        "t_local": 1762786646716,
+        "t_server": 1762786646719
+    },
+    {
+        "id": 15,
+        "type": "step",
+        "text": "крок dir=0 step=14",
+        "t_local": 1762786646736,
+        "t_server": 1762786646738
+    },
+    {
+        "id": 16,
+        "type": "step",
+        "text": "крок dir=0 step=15",
+        "t_local": 1762786646757,
+        "t_server": 1762786646760
+    },
+    {
+        "id": 17,
+        "type": "step",
+        "text": "крок dir=0 step=16",
+        "t_local": 1762786646776,
+        "t_server": 1762786646779
+    },
+    {
+        "id": 18,
+        "type": "step",
+        "text": "крок dir=0 step=17",
+        "t_local": 1762786646797,
+        "t_server": 1762786646799
+    },
+    {
+        "id": 20,
+        "type": "touch",
+        "text": "дотик до стінки anim",
+        "t_local": 1762786646816,
+        "t_server": 1762786646819
+    },
+    {
+        "id": 21,
+        "type": "reload",
+        "text": "Reload → квадрат у центрі, готовий до Start",
+        "t_local": 1762786649358,
+        "t_server": 1762786649361
+    },
+    {
+        "id": 22,
+        "type": "close",
+        "text": "натиснули Close",
+        "t_local": 1762786651438,
+        "t_server": 1762786651441
+    },
+    {
+        "id": 1,
+        "type": "play",
+        "text": "натиснули Play — з’явився work",
+        "t_local": 1762786917062,
+        "t_server": 1762786917067
+    },
+    {
+        "id": 2,
+        "type": "close",
+        "text": "натиснули Close",
+        "t_local": 1762786921477,
+        "t_server": 1762786921480
+    },
+    {
+        "id": 1,
+        "type": "play",
+        "text": "натиснули Play — з’явився work",
+        "t_local": 1762786924085,
+        "t_server": 1762786924088
+    },
+    {
+        "id": 2,
+        "type": "close",
+        "text": "натиснули Close",
+        "t_local": 1762786931957,
+        "t_server": 1762786931961
+    },
+    {
+        "id": 1,
+        "type": "play",
+        "text": "натиснули Play — з’явився work",
+        "t_local": 1762786936870,
+        "t_server": 1762786936874
+    },
+    {
+        "id": 2,
+        "type": "play",
+        "text": "натиснули Play — з’явився work",
+        "t_local": 1762786938414,
+        "t_server": 1762786938417
+    },
+    {
+        "id": 3,
+        "type": "play",
+        "text": "натиснули Play — з’явився work",
+        "t_local": 1762788902358,
+        "t_server": 1762788902369
+    }
+]
