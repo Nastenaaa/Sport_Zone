@@ -1,198 +1,905 @@
 [
     {
-        "id": 1,
-        "type": "play",
-        "text": "натиснули Play — з’явився work",
-        "t_local": 1762786642155,
-        "t_server": 1762786642198
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:35:10.097Z",
+        "t_server": 1765222510204
     },
     {
-        "id": 2,
-        "type": "start",
-        "text": "натиснули Start",
-        "t_local": 1762786646494,
-        "t_server": 1762786646497
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:35:10.872Z",
+        "t_server": 1765222510876
     },
     {
-        "id": 3,
-        "type": "step",
-        "text": "крок dir=0 step=2",
-        "t_local": 1762786646496,
-        "t_server": 1762786646500
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:35:12.259Z",
+        "t_server": 1765222512262
     },
     {
-        "id": 4,
-        "type": "step",
-        "text": "крок dir=0 step=3",
-        "t_local": 1762786646516,
-        "t_server": 1762786646520
-    },
-    {
-        "id": 5,
-        "type": "step",
-        "text": "крок dir=0 step=4",
-        "t_local": 1762786646536,
-        "t_server": 1762786646538
-    },
-    {
-        "id": 6,
-        "type": "step",
-        "text": "крок dir=0 step=5",
-        "t_local": 1762786646556,
-        "t_server": 1762786646559
-    },
-    {
-        "id": 7,
-        "type": "step",
-        "text": "крок dir=0 step=6",
-        "t_local": 1762786646576,
-        "t_server": 1762786646579
-    },
-    {
-        "id": 8,
-        "type": "step",
-        "text": "крок dir=0 step=7",
-        "t_local": 1762786646596,
-        "t_server": 1762786646599
-    },
-    {
-        "id": 9,
-        "type": "step",
-        "text": "крок dir=0 step=8",
-        "t_local": 1762786646616,
-        "t_server": 1762786646619
-    },
-    {
-        "id": 10,
-        "type": "step",
-        "text": "крок dir=0 step=9",
-        "t_local": 1762786646637,
-        "t_server": 1762786646641
-    },
-    {
-        "id": 11,
-        "type": "step",
-        "text": "крок dir=0 step=10",
-        "t_local": 1762786646657,
-        "t_server": 1762786646659
-    },
-    {
-        "id": 12,
-        "type": "step",
-        "text": "крок dir=0 step=11",
-        "t_local": 1762786646677,
-        "t_server": 1762786646679
-    },
-    {
-        "id": 13,
-        "type": "step",
-        "text": "крок dir=0 step=12",
-        "t_local": 1762786646697,
-        "t_server": 1762786646700
-    },
-    {
-        "id": 14,
-        "type": "step",
-        "text": "крок dir=0 step=13",
-        "t_local": 1762786646716,
-        "t_server": 1762786646719
-    },
-    {
-        "id": 15,
-        "type": "step",
-        "text": "крок dir=0 step=14",
-        "t_local": 1762786646736,
-        "t_server": 1762786646738
-    },
-    {
-        "id": 16,
-        "type": "step",
-        "text": "крок dir=0 step=15",
-        "t_local": 1762786646757,
-        "t_server": 1762786646760
-    },
-    {
-        "id": 17,
-        "type": "step",
-        "text": "крок dir=0 step=16",
-        "t_local": 1762786646776,
-        "t_server": 1762786646779
-    },
-    {
-        "id": 18,
-        "type": "step",
-        "text": "крок dir=0 step=17",
-        "t_local": 1762786646797,
-        "t_server": 1762786646799
-    },
-    {
-        "id": 20,
-        "type": "touch",
-        "text": "дотик до стінки anim",
-        "t_local": 1762786646816,
-        "t_server": 1762786646819
-    },
-    {
-        "id": 21,
-        "type": "reload",
-        "text": "Reload → квадрат у центрі, готовий до Start",
-        "t_local": 1762786649358,
-        "t_server": 1762786649361
-    },
-    {
-        "id": 22,
+        "seq": 4,
         "type": "close",
-        "text": "натиснули Close",
-        "t_local": 1762786651438,
-        "t_server": 1762786651441
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:35:13.696Z",
+        "t_server": 1765222513700
     },
     {
-        "id": 1,
-        "type": "play",
-        "text": "натиснули Play — з’явився work",
-        "t_local": 1762786917062,
-        "t_server": 1762786917067
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:35:30.764Z",
+        "t_server": 1765222530767
     },
     {
-        "id": 2,
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:35:31.969Z",
+        "t_server": 1765222531972
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:35:33.305Z",
+        "t_server": 1765222533309
+    },
+    {
+        "seq": 4,
         "type": "close",
-        "text": "натиснули Close",
-        "t_local": 1762786921477,
-        "t_server": 1762786921480
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:35:34.680Z",
+        "t_server": 1765222534683
     },
     {
-        "id": 1,
-        "type": "play",
-        "text": "натиснули Play — з’явився work",
-        "t_local": 1762786924085,
-        "t_server": 1762786924088
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:36:57.159Z",
+        "t_server": 1765222617163
     },
     {
-        "id": 2,
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:36:58.555Z",
+        "t_server": 1765222618559
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:36:59.894Z",
+        "t_server": 1765222619898
+    },
+    {
+        "seq": 4,
         "type": "close",
-        "text": "натиснули Close",
-        "t_local": 1762786931957,
-        "t_server": 1762786931961
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:37:01.240Z",
+        "t_server": 1765222621243
     },
     {
-        "id": 1,
-        "type": "play",
-        "text": "натиснули Play — з’явився work",
-        "t_local": 1762786936870,
-        "t_server": 1762786936874
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:37:44.057Z",
+        "t_server": 1765222664061
     },
     {
-        "id": 2,
-        "type": "play",
-        "text": "натиснули Play — з’явився work",
-        "t_local": 1762786938414,
-        "t_server": 1762786938417
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:37:44.720Z",
+        "t_server": 1765222664724
     },
     {
-        "id": 3,
-        "type": "play",
-        "text": "натиснули Play — з’явився work",
-        "t_local": 1762788902358,
-        "t_server": 1762788902369
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:37:46.121Z",
+        "t_server": 1765222666126
+    },
+    {
+        "seq": 4,
+        "type": "info",
+        "message": "reload — квадрат повернено в центр",
+        "client_time": "2025-12-08T19:37:46.873Z",
+        "t_server": 1765222666876
+    },
+    {
+        "seq": 5,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:37:47.560Z",
+        "t_server": 1765222667563
+    },
+    {
+        "seq": 6,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:37:48.971Z",
+        "t_server": 1765222668974
+    },
+    {
+        "seq": 7,
+        "type": "info",
+        "message": "reload — квадрат повернено в центр",
+        "client_time": "2025-12-08T19:37:49.536Z",
+        "t_server": 1765222669540
+    },
+    {
+        "seq": 8,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:37:49.977Z",
+        "t_server": 1765222669980
+    },
+    {
+        "seq": 9,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:37:51.371Z",
+        "t_server": 1765222671374
+    },
+    {
+        "seq": 10,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:37:52.424Z",
+        "t_server": 1765222672429
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:38:52.067Z",
+        "t_server": 1765222732073
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:44:48.610Z",
+        "t_server": 1765223088614
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:44:49.328Z",
+        "t_server": 1765223089330
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:44:50.716Z",
+        "t_server": 1765223090719
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:44:51.664Z",
+        "t_server": 1765223091668
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:45:03.482Z",
+        "t_server": 1765223103485
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:45:04.328Z",
+        "t_server": 1765223104331
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:45:05.714Z",
+        "t_server": 1765223105718
+    },
+    {
+        "seq": 4,
+        "type": "info",
+        "message": "reload — квадрат повернено в центр",
+        "client_time": "2025-12-08T19:45:06.489Z",
+        "t_server": 1765223106494
+    },
+    {
+        "seq": 5,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:45:07.640Z",
+        "t_server": 1765223107645
+    },
+    {
+        "seq": 6,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:45:09.047Z",
+        "t_server": 1765223109053
+    },
+    {
+        "seq": 7,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:45:09.697Z",
+        "t_server": 1765223109700
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:47:21.114Z",
+        "t_server": 1765223241118
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:47:22.024Z",
+        "t_server": 1765223242027
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:47:23.412Z",
+        "t_server": 1765223243418
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:47:24.088Z",
+        "t_server": 1765223244091
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:47:35.785Z",
+        "t_server": 1765223255789
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:47:36.680Z",
+        "t_server": 1765223256682
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:47:38.078Z",
+        "t_server": 1765223258082
+    },
+    {
+        "seq": 4,
+        "type": "info",
+        "message": "reload — квадрат повернено в центр",
+        "client_time": "2025-12-08T19:47:38.552Z",
+        "t_server": 1765223258554
+    },
+    {
+        "seq": 5,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:47:39.440Z",
+        "t_server": 1765223259443
+    },
+    {
+        "seq": 6,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:47:40.861Z",
+        "t_server": 1765223260865
+    },
+    {
+        "seq": 7,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:47:41.648Z",
+        "t_server": 1765223261650
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:48:11.026Z",
+        "t_server": 1765223291029
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:48:12.209Z",
+        "t_server": 1765223292214
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:48:13.606Z",
+        "t_server": 1765223293611
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:48:14.145Z",
+        "t_server": 1765223294289
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:50:36.921Z",
+        "t_server": 1765223436924
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:50:39.217Z",
+        "t_server": 1765223439219
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:50:40.224Z",
+        "t_server": 1765223440227
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:50:41.620Z",
+        "t_server": 1765223441624
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:50:42.320Z",
+        "t_server": 1765223442323
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:51:08.377Z",
+        "t_server": 1765223468380
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:51:09.232Z",
+        "t_server": 1765223469236
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:51:10.633Z",
+        "t_server": 1765223470637
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:51:11.664Z",
+        "t_server": 1765223471667
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:51:27.793Z",
+        "t_server": 1765223487795
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:51:28.456Z",
+        "t_server": 1765223488458
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:51:29.847Z",
+        "t_server": 1765223489852
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:51:30.521Z",
+        "t_server": 1765223490526
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:53:22.457Z",
+        "t_server": 1765223602461
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:53:24.744Z",
+        "t_server": 1765223604747
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:53:26.132Z",
+        "t_server": 1765223606136
+    },
+    {
+        "seq": 4,
+        "type": "info",
+        "message": "reload — квадрат повернено в центр",
+        "client_time": "2025-12-08T19:53:27.656Z",
+        "t_server": 1765223607659
+    },
+    {
+        "seq": 5,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:53:28.529Z",
+        "t_server": 1765223608535
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T19:55:49.558Z",
+        "t_server": 1765223749572
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T19:55:50.385Z",
+        "t_server": 1765223750387
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T19:55:51.780Z",
+        "t_server": 1765223751783
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T19:55:52.400Z",
+        "t_server": 1765223752402
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:00:45.761Z",
+        "t_server": 1765224045765
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:00:46.352Z",
+        "t_server": 1765224046355
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:00:47.741Z",
+        "t_server": 1765224047750
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T20:00:48.200Z",
+        "t_server": 1765224048203
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:07:09.382Z",
+        "t_server": 1765224429386
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:07:10.437Z",
+        "t_server": 1765224430441
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:07:11.825Z",
+        "t_server": 1765224431830
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T20:07:12.468Z",
+        "t_server": 1765224432471
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:10:26.389Z",
+        "t_server": 1765224626392
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:10:27.285Z",
+        "t_server": 1765224627288
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:10:28.682Z",
+        "t_server": 1765224628686
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T20:10:29.308Z",
+        "t_server": 1765224629311
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:10:30.469Z",
+        "t_server": 1765224630472
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:10:44.605Z",
+        "t_server": 1765224644609
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:10:45.813Z",
+        "t_server": 1765224645817
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:10:47.213Z",
+        "t_server": 1765224647216
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T20:10:48.724Z",
+        "t_server": 1765224648727
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:11:09.038Z",
+        "t_server": 1765224669040
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:11:09.837Z",
+        "t_server": 1765224669839
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:11:11.227Z",
+        "t_server": 1765224671231
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T20:11:11.829Z",
+        "t_server": 1765224671831
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:11:25.534Z",
+        "t_server": 1765224685537
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:11:33.180Z",
+        "t_server": 1765224693183
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:11:34.574Z",
+        "t_server": 1765224694579
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T20:11:35.172Z",
+        "t_server": 1765224695175
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:12:22.985Z",
+        "t_server": 1765224742988
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:12:24.052Z",
+        "t_server": 1765224744055
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:12:25.450Z",
+        "t_server": 1765224745454
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T20:12:26.717Z",
+        "t_server": 1765224746719
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:12:49.175Z",
+        "t_server": 1765224769178
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:12:50.005Z",
+        "t_server": 1765224770007
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:12:51.397Z",
+        "t_server": 1765224771400
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T20:12:52.013Z",
+        "t_server": 1765224772018
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:13:20.461Z",
+        "t_server": 1765224800464
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:13:21.748Z",
+        "t_server": 1765224801752
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:13:23.143Z",
+        "t_server": 1765224803146
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T20:13:23.844Z",
+        "t_server": 1765224803846
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:14:55.230Z",
+        "t_server": 1765224895236
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:18:46.733Z",
+        "t_server": 1765225126736
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:18:47.508Z",
+        "t_server": 1765225127511
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:18:48.900Z",
+        "t_server": 1765225128905
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:19:12.893Z",
+        "t_server": 1765225152898
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:19:13.629Z",
+        "t_server": 1765225153632
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:19:15.030Z",
+        "t_server": 1765225155033
+    },
+    {
+        "seq": 4,
+        "type": "close",
+        "message": "користувач закрив work",
+        "client_time": "2025-12-08T20:19:16.173Z",
+        "t_server": 1765225156183
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:19:18.072Z",
+        "t_server": 1765225158075
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:19:24.653Z",
+        "t_server": 1765225164656
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:19:26.894Z",
+        "t_server": 1765225166897
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:19:48.654Z",
+        "t_server": 1765225188657
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:19:58.973Z",
+        "t_server": 1765225198977
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:20:00.101Z",
+        "t_server": 1765225200103
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:20:01.491Z",
+        "t_server": 1765225201496
+    },
+    {
+        "seq": 4,
+        "type": "info",
+        "message": "reload — квадрат повернено в центр",
+        "client_time": "2025-12-08T20:20:05.125Z",
+        "t_server": 1765225205128
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:20:23.480Z",
+        "t_server": 1765225223484
+    },
+    {
+        "seq": 2,
+        "type": "info",
+        "message": "start",
+        "client_time": "2025-12-08T20:20:35.886Z",
+        "t_server": 1765225235892
+    },
+    {
+        "seq": 3,
+        "type": "info",
+        "message": "дотик до стінки",
+        "client_time": "2025-12-08T20:20:37.286Z",
+        "t_server": 1765225237290
+    },
+    {
+        "seq": 4,
+        "type": "info",
+        "message": "reload — квадрат повернено в центр",
+        "client_time": "2025-12-08T20:21:23.637Z",
+        "t_server": 1765225283640
+    },
+    {
+        "seq": 1,
+        "type": "open",
+        "message": "відкрито work",
+        "client_time": "2025-12-08T20:31:45.113Z",
+        "t_server": 1765225905128
     }
 ]

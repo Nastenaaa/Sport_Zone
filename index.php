@@ -2,37 +2,40 @@
 $x = "SportZone — твій простір сили й енергії";
 $y = "2025 SportZone • Instagram: @sportzone.ua";
 
-/*5 сторінок*/
+/* сторінки, які рендеряться в index.php */
 $pages = [
   "home"      => ["title" => "Головна"],
   "workouts"  => ["title" => "Тренування"],
   "nutrition" => ["title" => "Харчування"],
   "tips"      => ["title" => "Поради"],
   "contacts"  => ["title" => "Контакти"],
-  "anim"      => ["title" => "Анімація"],
 ];
 
-/*активна сторінка з URL*/
+/* активна сторінка з URL */
 $page = $_GET["page"] ?? "home";
-if (!array_key_exists($page, $pages)) { $page = "home"; }
+if (!array_key_exists($page, $pages)) { 
+    $page = "home"; 
+}
 
-/*меню з масиву сторінок */
+/* меню: 5 сторінок + окремо пункт "Анімація" → anim/play.php */
 $menuBlock = 2;
 $menu = [];
 foreach ($pages as $slug => $meta) {
-  
-  $href = ($slug === 'anim') ? '/Sport_zone/anim/play.php' : ('?page=' . $slug);
-  $menu[] = [
-    "title"  => $meta["title"],
-    "href"   => $href,
-    "active" => ($slug === $page)  
-  ];
+    $menu[] = [
+        "title"  => $meta["title"],
+        "href"   => "index.php?page=" . $slug,
+        "active" => ($slug === $page),
+    ];
 }
+// додаємо пункт меню "Анімація", який веде на окрему сторінку
+$menu[] = [
+    "title"  => "Анімація",
+    "href"   => "anim/play.php",
+    "active" => false, // активний уже на самій сторінці anim/play.php
+];
 
-
-/* контент по сторінках (змінні з UL/OL/LI/IMG/A/MAP)*/
+/* контент по сторінках */
 function contentFor($page){
-  
   $plate = "images/healthy_plate.jpg";   
   $map   = "images/fitness_map.jpg";     
 
@@ -46,7 +49,6 @@ function contentFor($page){
         3 => ["«Сьогодні — найкращий день, щоб почати рухатися!»"],
         4 => [
           "Програма тренувань на день:",
-          // OL/LI
           "<ol>
              <li>Розминка — 10 хв.</li>
              <li>Присідання — 3×15</li>
@@ -64,7 +66,7 @@ function contentFor($page){
         ],
       ];
 
-    case "nutrition": /*IMG + A */
+    case "nutrition":
       return [
         1 => [
           "Збалансоване харчування — половина успіху.",
@@ -73,7 +75,6 @@ function contentFor($page){
         3 => ["«Їжа — це паливо. Обирай якісне!»"],
         4 => [
           "Приклад корисної тарілки:",
-  
           "<a href='https://patelnya.com.ua/category/retsepty/zdorove-harchuvannya-retsepty/' target='_blank' rel='noopener'>
              <img src='{$plate}' alt='Здорова тарілка' width='320'>
            </a>",
@@ -88,38 +89,32 @@ function contentFor($page){
         ],
       ];
 
-case "tips":      /* IMG + MAP */
-  return [
-    1 => [
-      "Мотивація з'являється в процесі — головне почати.",
-      "Веди нотатки про настрій, сон і тренування."
-    ],
-    3 => ["«Маленькі звички щодня = великі зміни з часом.»"],
-    4 => [
-      "Натискай на частини картинки:",
-      // Зображення з картою посилань
-      "<img src='images/fitness_map.jpg' usemap='#fitmap' width='480' alt='Фітнес-карта'>
-       <map name='fitmap'>
-         <!-- Ліва частина (тарілка) → Харчування -->
-         <area shape='rect' coords='0,0,240,240' href='?page=nutrition' alt='Харчування'>
-         
-         <!-- Права частина (жінка у спорті) → Тренування -->
-         <area shape='rect' coords='240,0,480,240' href='?page=workouts' alt='Тренування'>
-       </map>",
-    ],
-    5 => [
-      "Сон 7–8 годин — ключ до відновлення.",
-      "Плануй відпочинок так само уважно, як і тренування."
-    ],
-    6 => [
-      "Є питання або ідеї? Пиши на <a href='mailto:sportzone.ua@gmail.com'>sportzone.ua@gmail.com</a>.",
-      "Підписуйся на наш Instagram: <a href='https://instagram.com/sportzone.ua' target='_blank' rel='noopener'>@sportzone.ua</a>"
-    ],
-  ];
+    case "tips":
+      return [
+        1 => [
+          "Мотивація з'являється в процесі — головне почати.",
+          "Веди нотатки про настрій, сон і тренування."
+        ],
+        3 => ["«Маленькі звички щодня = великі зміни з часом.»"],
+        4 => [
+          "Натискай на частини картинки:",
+          "<img src='images/fitness_map.jpg' usemap='#fitmap' width='480' alt='Фітнес-карта'>
+           <map name='fitmap'>
+             <area shape='rect' coords='0,0,240,240' href='?page=nutrition' alt='Харчування'>
+             <area shape='rect' coords='240,0,480,240' href='?page=workouts' alt='Тренування'>
+           </map>",
+        ],
+        5 => [
+          "Сон 7–8 годин — ключ до відновлення.",
+          "Плануй відпочинок так само уважно, як і тренування."
+        ],
+        6 => [
+          "Є питання або ідеї? Пиши на <a href='mailto:sportzone.ua@gmail.com'>sportzone.ua@gmail.com</a>.",
+          "Підписуйся на наш Instagram: <a href='https://instagram.com/sportzone.ua' target='_blank' rel='noopener'>@sportzone.ua</a>"
+        ],
+      ];
 
-
-
-    case "contacts":  /* UL / LI + A */
+    case "contacts":
       return [
         1 => [
           "Зв'яжись із командою SportZone — будемо раді допомогти.",
@@ -128,7 +123,6 @@ case "tips":      /* IMG + MAP */
         3 => ["«Ми поруч, щоб підтримати твій рух уперед.»"],
         4 => [
           "Наші контакти:",
-          // ненумерований список (UL/LI)
           "<ul>
             <li>Email: <a href='mailto:sportzone.ua@gmail.com'>sportzone.ua@gmail.com</a></li>
             <li>Instagram: <a href='https://instagram.com/sportzone.ua' target='_blank' rel='noopener'>@sportzone.ua</a></li>
@@ -145,7 +139,7 @@ case "tips":      /* IMG + MAP */
         ],
       ];
 
-    default:          /* home — UL / LI */
+    default:          /* home */
       return [
         1 => [
           "Ласкаво просимо до SportZone — місця, де щоденна активність стає звичкою.",
@@ -154,7 +148,6 @@ case "tips":      /* IMG + MAP */
         3 => ["«Маленькі кроки щодня приводять до великих результатів.»"],
         4 => [
           "Чому обирають SportZone?",
-          // маркований список (UL/LI)
           "<ul>
              <li>Програми для всіх рівнів</li>
              <li>Корисні поради з харчування</li>
@@ -173,7 +166,7 @@ case "tips":      /* IMG + MAP */
   }
 }
 
-/* рендер: якщо елемент починається з '<', виводимо як HTML; інакше — <p>…</p> */
+/* рендер фрагментів */
 function render_chunks($chunks){
   if (!$chunks) return;
   foreach ($chunks as $chunk){
@@ -190,10 +183,10 @@ $texts = contentFor($page);
 /* опис блоків для рендеру */
 $blocks = [
   1 => ['area'=>'top',    'bg'=>'bg-blue',  'badge'=>'x'],
-  2 => ['area'=>'left',   'bg'=>'bg-peach'              ],
-  3 => ['area'=>'strip',  'bg'=>'bg-green'              ],
-  4 => ['area'=>'center', 'bg'=>'bg-white'              ],
-  5 => ['area'=>'right',  'bg'=>'bg-peach'              ],
+  2 => ['area'=>'left',   'bg'=>'bg-peach'],
+  3 => ['area'=>'strip',  'bg'=>'bg-green'],
+  4 => ['area'=>'center', 'bg'=>'bg-white'],
+  5 => ['area'=>'right',  'bg'=>'bg-peach'],
   6 => ['area'=>'bottom', 'bg'=>'bg-blue',  'badge'=>'y'],
 ];
 ?>

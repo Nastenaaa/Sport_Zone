@@ -9,7 +9,8 @@ $y = "© 2025 SportZone • @sportzone.ua";
   <meta charset="utf-8">
   <title>SportZone — Анімація</title>
   <link rel="stylesheet" href="../styles.css">
-  <link rel="stylesheet" href="anim.css">
+  <link rel="stylesheet" href="anim.css?v=2">
+
 </head>
 <body>
   <div class="page">
@@ -32,7 +33,7 @@ $y = "© 2025 SportZone • @sportzone.ua";
     </section>
 
     <section class="block area-strip bg-green" aria-label="Блок 3">
-      <div class="content"><b>Завдання:</b> Play → з’являється «work» у центрі (блок 4). Close → «work» зникає, нижче показується таблиця подій (LocalStorage vs Server).</div>
+      <div class="content"><b>Завдання:</b> Play → з’являється «work» у центрі (блок 4). Close → «work» зникає, і нижче відображаються події (LocalStorage та Server).</div>
     </section>
  
     <section class="block area-center bg-white" aria-label="Блок 4">
@@ -46,6 +47,23 @@ $y = "© 2025 SportZone • @sportzone.ua";
         <div id="results"></div>
         
         <div id="workHost"></div>
+        <div id="eventsCompare" hidden>
+  <table id="tblLocal">
+    <thead>
+      <tr><th colspan="4">LocalStorage події</th></tr>
+      <tr><th>#</th><th>Тип</th><th>Повідомлення</th><th>Час</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <table id="tblServer">
+    <thead>
+      <tr><th colspan="4">Server події</th></tr>
+      <tr><th>#</th><th>Тип</th><th>Повідомлення</th><th>Час</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</div>
       </div>
     </section>
    
@@ -68,6 +86,6 @@ $y = "© 2025 SportZone • @sportzone.ua";
       getBoth: '../api/anim_logs.php'     
     };
   </script>
-  <script src="anim.js"></script>
+  <script src="anim.js?v=3"></script>
 </body>
 </html>
